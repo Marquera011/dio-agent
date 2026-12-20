@@ -140,3 +140,31 @@ Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um 
 O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
 
 Bons estudos, e vem com a gente. 🚀
+
+---
+
+## Especialização em Cibersegurança
+
+Este projeto especializa o DIO Agent como mentor de cibersegurança, com foco em análise de vulnerabilidades e fundamentos de segurança da informação.
+
+### Arquivos adicionados
+
+- `skills/vulnerability-analysis/SKILL.md`: orientações para análise de vulnerabilidades.
+- `skills/vulnerability-analysis/README.md`: documentação da especialização.
+- `agent/knowledge/security-basics.md`: conceitos fundamentais de segurança da informação.
+
+### Arquivos atualizados
+
+- `agent/persona.md`: inclusão da especialização em cibersegurança.
+- `AGENTS.md`: registro da nova Skill na tabela de habilidades.
+
+### Melhoria escolhida
+
+Foi adicionada uma metodologia de análise que considera causa, impacto, probabilidade, severidade e recomendações de correção.
+
+O agente também foi orientado a priorizar ambientes autorizados e explicar os conceitos de maneira didática.
+
+### Observação
+
+A especialização foi documentada e integrada aos arquivos de configuração do agente. A execução prática e a validação com um harness devem ser realizadas separadamente.
+
